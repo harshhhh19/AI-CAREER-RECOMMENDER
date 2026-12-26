@@ -1,0 +1,9 @@
+role,skills,interests,min_education,avg_salary_lpa,summary
+Data Scientist,python statistics machine learning pandas numpy sql visualization,analytics research modeling numbers predictions,Bachelor's,8 - 18 LPA,Data se patterns aur predictive models banata hai.
+Machine Learning Engineer,python scikit-learn tensorflow pytorch mlops docker git api,ai systems automation deployment algorithms,Bachelor's,10 - 22 LPA,ML models ko production aur real apps mein deploy karta hai.
+GenAI / LLM Application Developer,python llm rag embeddings prompt engineering fastapi streamlit,chatbots agents ai tools automation,Bachelor's,10 - 24 LPA,AI assistants aur GenAI apps banata hai.
+Frontend / UI Developer,html css javascript react typescript ui ux figma,design interfaces web apps visual polish,Diploma / Bachelor's,5 - 12 LPA,Responsive web interfaces banata hai.
+Backend Python Developer,python fastapi django flask sql postgresql rest api redis,servers databases architecture backend logic,Diploma / Bachelor's,6 - 14 LPA,APIs aur database systems handle karta hai.
+Data Analyst / BI Analyst,excel sql power bi tableau python statistics,dashboards reporting business insights,Diploma / Bachelor's,4.5 - 10 LPA,Business reports aur dashboards banata hai.
+Cloud & DevOps Engineer,linux aws docker kubernetes ci cd terraform git,infrastructure automation reliability scaling,Bachelor's,8 - 18 LPA,Cloud servers aur deployment pipelines manage karta hai.
+Cybersecurity Analyst,networking linux siem threat analysis python soc,security auditing defense incident response,Diploma / Bachelor's,6 - 15 LPA,Systems aur networks ko protect karta hai.
